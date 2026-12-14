@@ -1,4 +1,4 @@
-FROM ghcr.io/luzifer-docker/archlinux:latest@sha256:912ca445eab6fd6ca0849c59bbb4c4f0fff6c70bac386d370587c28389bbd7e3
+FROM ghcr.io/luzifer-docker/archlinux:latest@sha256:7d268ebacb0c9fd7ea5a48773daf580f5cd6a575cacdd7ab927113c729987d92
 
 COPY build.sh /usr/local/bin/
 RUN bash /usr/local/bin/build.sh
